@@ -1,0 +1,72 @@
+.container{
+    justify-content: center;
+    text-align: center;
+}
+
+.form {
+    background-color: rgb(254, 255, 255);
+    padding: 10px;
+    color: black;
+    border-radius: 20px;
+    border: solid 1px black;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+input {
+    height: 30px;
+    border-radius: 20px;
+    color: black;
+    background-color: rgba(202, 224, 224, 0.855);
+
+    &::placeholder {
+        color: black;
+        font-size: 14px;
+        font-weight: 700;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    &:hover {
+        background-color: rgba(183, 202, 202, 0.156);
+    }
+}
+
+button {
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgb(166, 222, 135);
+    border: solid 1px black;
+    color: black;
+    margin-left: 10px;
+
+
+    &:hover {
+        background-color: #9ed87e;
+    }
+}
+
+.add{
+    text-align: center;
+    width: 300px;
+    margin-left: 50px;
+}
+
+.delete {
+    background-color: rgba(255, 0, 0, 0.467);
+
+    &:hover {
+        background-color: #a5340e;
+    }
+}
+
+ul {
+    list-style: none;
+}
+
+li{
+    margin-bottom: 5px;
+    align-items: center;
+}
